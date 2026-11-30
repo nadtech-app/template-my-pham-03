@@ -1,0 +1,590 @@
+{
+ "name": "Sudes Beauty",
+ "brand": "Dino Beaute",
+ "slogan": "Không phải những người đẹp là những người hạnh phúc, mà những người hạnh phúc mới là những người đẹp.",
+ "logo": "/images/logo.webp",
+ "payment": "/images/paymentfoo.webp",
+ "newsletterIcon": "/images/icon_regis.webp",
+ "titleIcon": "/images/icon_title.webp",
+ "titleIcon2": "/images/icon_title_2.webp",
+ "flashIcon": "/images/flash.webp",
+ "hotIcon": "/images/icon_hot_hea.webp",
+ "topbar": [
+  "100% Chính Hãng",
+  "Nhập DINO25 Giảm Thêm 25K",
+  "Giá Tốt Nhất"
+ ],
+ "quickLinks": [
+  {
+   "title": "Hệ thống cửa hàng",
+   "href": "/he-thong-cua-hang",
+   "icon": "/images/maps_page_icon.webp"
+  },
+  {
+   "title": "Tạp chí làm đẹp",
+   "href": "/tin-tuc",
+   "icon": "/images/tapchi_page_icon.webp"
+  },
+  {
+   "title": "Trung tâm hỗ trợ",
+   "href": "/lien-he",
+   "icon": "/images/ttht_page_icon.webp"
+  },
+  {
+   "title": "Khảo sát tiêu dùng",
+   "href": "/khao-sat-ve-tieu-dung-my-pham",
+   "icon": "/images/kstd_page_icon.webp"
+  }
+ ],
+ "nav": [
+  {
+   "title": "Trang chủ",
+   "href": "/",
+   "children": []
+  },
+  {
+   "title": "Thương hiệu",
+   "href": "/thuong-hieu",
+   "children": [
+    {
+     "title": "A'pieu",
+     "href": "/a-pieu",
+     "children": []
+    },
+    {
+     "title": "AHC",
+     "href": "/ahc",
+     "children": []
+    },
+    {
+     "title": "Banila Co",
+     "href": "/banila-co",
+     "children": []
+    },
+    {
+     "title": "Cosrx",
+     "href": "/cosrx",
+     "children": []
+    },
+    {
+     "title": "Club Clio",
+     "href": "/club-clio",
+     "children": []
+    },
+    {
+     "title": "Dear Dahlia",
+     "href": "/dear-dahlia",
+     "children": []
+    },
+    {
+     "title": "Dermatory",
+     "href": "/dermatory",
+     "children": []
+    },
+    {
+     "title": "Peripera",
+     "href": "/peripera",
+     "children": []
+    },
+    {
+     "title": "The Face Shop",
+     "href": "/the-face-shop",
+     "children": []
+    },
+    {
+     "title": "Garnier",
+     "href": "/garnier",
+     "children": []
+    },
+    {
+     "title": "Kai",
+     "href": "/kai",
+     "children": []
+    },
+    {
+     "title": "Hada Labo",
+     "href": "/hada-labo",
+     "children": []
+    },
+    {
+     "title": "L'oreal Paris",
+     "href": "/l-oreal-paris",
+     "children": []
+    },
+    {
+     "title": "LA ROCHE-POSAY",
+     "href": "/la-roche-posay",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "Trang điểm",
+   "href": "/trang-diem",
+   "children": [
+    {
+     "title": "Trang điểm mặt",
+     "href": "/trang-diem-khuon-mat",
+     "children": [
+      {
+       "title": "Kem nền",
+       "href": "/kem-nen"
+      },
+      {
+       "title": "Che khuyết điểm",
+       "href": "/che-khuyet-diem"
+      },
+      {
+       "title": "Kem lót",
+       "href": "/kem-lot"
+      },
+      {
+       "title": "Phấn má hồng",
+       "href": "/phan-ma-hong"
+      },
+      {
+       "title": "Phấn nước Cushion",
+       "href": "/phan-nuoc-cushion"
+      },
+      {
+       "title": "Phấn phủ",
+       "href": "/phan-phu"
+      },
+      {
+       "title": "Tạo khối - Highlighter",
+       "href": "/tao-khoi-highlighter"
+      },
+      {
+       "title": "Kem nền",
+       "href": "/kem-nen"
+      }
+     ]
+    },
+    {
+     "title": "Trang điểm mắt",
+     "href": "/trang-diem-mat",
+     "children": [
+      {
+       "title": "Mascara",
+       "href": "/mascara"
+      },
+      {
+       "title": "Kẻ chân mày",
+       "href": "/ke-chan-may"
+      },
+      {
+       "title": "Phấn mắt",
+       "href": "/phan-mat"
+      },
+      {
+       "title": "Kẻ viền mắt",
+       "href": "/ke-phan-mat"
+      },
+      {
+       "title": "Phụ kiện trang điểm",
+       "href": "/phu-kien-trang-diem"
+      },
+      {
+       "title": "Bông mút trang điểm",
+       "href": "/bong-mut-trang-diem"
+      },
+      {
+       "title": "Bông Cotton",
+       "href": "/bong-cotton"
+      },
+      {
+       "title": "Phụ kiện trang điểm khác",
+       "href": "/phu-kien-trang-diem-khac"
+      }
+     ]
+    },
+    {
+     "title": "Trang điểm môi",
+     "href": "/trang-diem-moi",
+     "children": [
+      {
+       "title": "Son thoi",
+       "href": "/son-thoi"
+      },
+      {
+       "title": "Son tint",
+       "href": "/son-tint"
+      },
+      {
+       "title": "Son bóng",
+       "href": "/son-bong"
+      },
+      {
+       "title": "Son dưỡng môi",
+       "href": "/son-duong-moi"
+      }
+     ]
+    }
+   ],
+   "banner": "/images/mega-1-image-2.webp"
+  },
+  {
+   "title": "Dưỡng da",
+   "href": "/duong-da",
+   "children": [
+    {
+     "title": "Dưỡng da mặt",
+     "href": "/duong-da-mat",
+     "children": [
+      {
+       "title": "Nước cân bằng",
+       "href": "/nuoc-can-bang"
+      },
+      {
+       "title": "Xịt khoáng",
+       "href": "/xit-khoang"
+      },
+      {
+       "title": "Sữa dưỡng",
+       "href": "/sua-duong"
+      },
+      {
+       "title": "Tinh chất dưỡng",
+       "href": "/tinh-chat-duong"
+      },
+      {
+       "title": "Kem dưỡng mắt",
+       "href": "/kem-duong-mat"
+      },
+      {
+       "title": "Kem dưỡng da mặt",
+       "href": "/kem-duong-da-mat"
+      },
+      {
+       "title": "Bộ dưỡng chăm sóc da",
+       "href": "/bo-duong-cham-soc-da"
+      }
+     ]
+    },
+    {
+     "title": "Làm sạch",
+     "href": "/lam-sach",
+     "children": [
+      {
+       "title": "Sữa rửa mặt",
+       "href": "/sua-rua-mat"
+      },
+      {
+       "title": "Tẩy trang da mặt",
+       "href": "/tay-trang-da-mat"
+      },
+      {
+       "title": "Tẩy trang cho môi và mắt",
+       "href": "/tay-trang-cho-moi-va-mat"
+      },
+      {
+       "title": "Tẩy tế bào chết mặt",
+       "href": "/tay-te-bao-chet-mat"
+      },
+      {
+       "title": "Phụ kiện làm sạch",
+       "href": "/phu-kien-lam-sach"
+      }
+     ]
+    },
+    {
+     "title": "Mặt nạ",
+     "href": "/mat-na",
+     "children": [
+      {
+       "title": "Mặt nạ giấy",
+       "href": "/mat-na-giay"
+      },
+      {
+       "title": "Mặt nạ môi",
+       "href": "/mat-na-moi"
+      },
+      {
+       "title": "Mặt nạ dưỡng",
+       "href": "/mat-na-duong"
+      },
+      {
+       "title": "Mặt nạ tay chân",
+       "href": "/mat-na-tay-chan-1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chăm sóc cá nhân",
+   "href": "/cham-soc-ca-nhan",
+   "children": [
+    {
+     "title": "Chăm sóc body",
+     "href": "/cham-soc-body",
+     "children": [
+      {
+       "title": "Sữa tắm",
+       "href": "/sua-tam"
+      },
+      {
+       "title": "Dưỡng thể",
+       "href": "/duong-the"
+      },
+      {
+       "title": "Làm sạch tế bào chết cơ thể",
+       "href": "/lam-sach-te-bao-chet-co-the"
+      },
+      {
+       "title": "Phụ kiện chăm sóc cơ thể",
+       "href": "/phu-kien-cham-soc-co-the"
+      },
+      {
+       "title": "Nước hoa / Xịt thơm body",
+       "href": "/nuoc-hoa-xit-thom-body"
+      }
+     ]
+    },
+    {
+     "title": "Chăm sóc tóc",
+     "href": "/cham-soc-toc",
+     "children": [
+      {
+       "title": "Dầu gội - Dầu xả",
+       "href": "/dau-goi-dau-xa"
+      },
+      {
+       "title": "Dưỡng tóc",
+       "href": "/duong-toc"
+      },
+      {
+       "title": "Tạo kiểu tóc",
+       "href": "/tao-kieu-toc"
+      },
+      {
+       "title": "Chăm sóc tay chân",
+       "href": "/cham-soc-tay-chan"
+      },
+      {
+       "title": "Kem dưỡng tay chân",
+       "href": "/kem-duong-tay-chan"
+      },
+      {
+       "title": "Mặt nạ tay chân",
+       "href": "/mat-na-tay-chan-1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Khuyến mãi HOT",
+   "href": "/khuyen-mai-hot",
+   "children": [
+    {
+     "title": "SALE GIỮA THÁNG - DEAL ĐỘC QUYỀN",
+     "href": "/sale-giua-thang-deal-nua-gia-doc-quyen",
+     "children": [
+      {
+       "title": "CeraVe Mua 1 Tặng 2 (Số lượng có hạn)",
+       "href": "/cerave-mua-1-tang-2-so-luong-co-han"
+      }
+     ]
+    },
+    {
+     "title": "Giảm 150K Cho Đơn Hàng 1.199K",
+     "href": "/giam-150k-cho-don-hang-1-199k",
+     "children": [
+      {
+       "title": "Deal Hot Giảm Hơn 60%",
+       "href": "/deal-hot-giam-hon-60"
+      }
+     ]
+    },
+    {
+     "title": "Black Friday - Săn deal cực cháy",
+     "href": "/black-friday-san-deal-cuc-chay",
+     "children": [
+      {
+       "title": "Deal sốc 1K-4K (Chỉ 19/11)",
+       "href": "/deal-soc-1k-4k-chi-19-11"
+      }
+     ]
+    },
+    {
+     "title": "HOT DEAL THÁNG 9",
+     "href": "/hot-deal-thang-9",
+     "children": [
+      {
+       "title": "Deal siêu hời - Nàng rạng ngời",
+       "href": "/deal-sieu-hoi-nang-rang-ngoi"
+      },
+      {
+       "title": "Quà xịn ngày đôi",
+       "href": "/qua-xin-ngay-doi"
+      }
+     ]
+    }
+   ],
+   "banner": null
+  },
+  {
+   "title": "Sản phẩm mới",
+   "href": "/san-pham-moi",
+   "children": []
+  },
+  {
+   "title": "Top bán chạy",
+   "href": "/top-ban-chay",
+   "children": []
+  },
+  {
+   "title": "Chăm sóc cơ thể",
+   "href": "/cham-soc-co-the",
+   "children": []
+  },
+  {
+   "title": "Nhận mã ưu đãi",
+   "href": "/nhan-ma-uu-dai",
+   "children": []
+  }
+ ],
+ "contact": {
+  "phone": "0859571638",
+  "phoneDisplay": "0859.571.638",
+  "email": "nad.duyna@gmail.com",
+  "address": "NAD Technologies – nadtech.app",
+  "zalo": "https://zalo.me/0859571638",
+  "facebook": "https://www.facebook.com/Saccapabha",
+  "website": "https://nadtech.app/"
+ },
+ "footerColumns": [
+  {
+   "title": "Chính sách",
+   "links": [
+    {
+     "title": "Chính sách và quy định chung",
+     "href": "/chinh-sach-va-quy-dinh-chung"
+    },
+    {
+     "title": "Chính sách thanh toán",
+     "href": "/chinh-sach-thanh-toan"
+    },
+    {
+     "title": "Chính sách giao nhận",
+     "href": "/chinh-sach-giao-nhan"
+    },
+    {
+     "title": "Chính sách đổi trả sản phẩm",
+     "href": "/chinh-sach-doi-tra-san-pham"
+    },
+    {
+     "title": "Chính sách bảo mật thông tin cá nhân",
+     "href": "/chinh-sach-bao-mat-thong-tin-ca-nhan"
+    },
+    {
+     "title": "Điều khoản sử dụng",
+     "href": "/dieu-khoan-su-dung"
+    }
+   ]
+  },
+  {
+   "title": "Hỗ trợ",
+   "links": [
+    {
+     "title": "Quyền lợi Dino-er",
+     "href": "/quyen-loi-dino-er"
+    },
+    {
+     "title": "Thông tin thành viên",
+     "href": "/thong-tin-thanh-vien"
+    },
+    {
+     "title": "Tích điểm đổi quà",
+     "href": "/tich-diem-doi-qua"
+    },
+    {
+     "title": "Hệ thống cửa hàng",
+     "href": "/he-thong-cua-hang"
+    },
+    {
+     "title": "Tuyển dụng",
+     "href": "/tuyen-dung"
+    },
+    {
+     "title": "Liên hệ",
+     "href": "/lien-he"
+    }
+   ]
+  }
+ ],
+ "policyIcons": [
+  {
+   "image": "/images/policy_image_1.webp",
+   "text": "Nhận Sudes Point cho mỗi lần mua"
+  },
+  {
+   "image": "/images/policy_image_2.webp",
+   "text": "Luôn có 14 ngày đổi trả miễn phí"
+  },
+  {
+   "image": "/images/policy_image_3.webp",
+   "text": "Giao nhanh miễn phí 2H Trễ tặng 100K"
+  },
+  {
+   "image": "/images/policy_image_4.webp",
+   "text": "Dino đền 100% nếu phát hiện hàng giả"
+  }
+ ],
+ "coupons": [
+  {
+   "value": "10%",
+   "code": "DINOS10",
+   "desc": "Mã giảm 10% cho đơn hàng tối thiểu 500k."
+  },
+  {
+   "value": "15%",
+   "code": "DINOS15",
+   "desc": "Mã giảm 15% cho đơn hàng tối thiểu 800k."
+  },
+  {
+   "value": "20%",
+   "code": "DINOS20",
+   "desc": "Mã giảm 20% cho đơn hàng tối thiểu 1000k."
+  },
+  {
+   "value": "0K",
+   "code": "FREESHIP",
+   "desc": "Miễn phí vận chuyển cho đơn hàng trên 1500K."
+  }
+ ],
+ "couponIcon": "/images/icon_coupon.webp",
+ "storeStats": [
+  {
+   "value": "12 +",
+   "label": "Cửa hàng",
+   "icon": "/images/thong_ke1.webp"
+  },
+  {
+   "value": "63 +",
+   "label": "Tỉnh thành",
+   "icon": "/images/thong_ke2.webp"
+  },
+  {
+   "value": "3 +",
+   "label": "Văn phòng",
+   "icon": "/images/thong_ke3.webp"
+  },
+  {
+   "value": "200 +",
+   "label": "Nhân viên",
+   "icon": "/images/thong_ke4.webp"
+  }
+ ],
+ "collectionBanners": [
+  "/images/img_3col_1.webp",
+  "/images/img_3col_2.webp",
+  "/images/img_3col_3.webp"
+ ],
+ "blogBanners": [
+  "/images/img_3blog_1.webp",
+  "/images/img_3blog_2.webp",
+  "/images/img_3blog_3.webp"
+ ]
+}
