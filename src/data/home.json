@@ -1,0 +1,312 @@
+{
+ "slider": [
+  {
+   "href": "/collections/all",
+   "image": "/images/slider_1.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/slider_2.webp"
+  }
+ ],
+ "sliderRight": [
+  {
+   "href": "/collections/all",
+   "image": "/images/banner_right_1.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/banner_right_2.webp"
+  }
+ ],
+ "categories": [
+  {
+   "href": "/trang-diem",
+   "image": "/images/danhmuc_1.webp",
+   "title": "Trang điểm",
+   "count": "15",
+   "products": [
+    {
+     "slug": "phan-nuoc-aprilskin-ma-thuat-mau-sang-hong-22-pink-beige-15g",
+     "image": "/images/hansunge-aprilskin-magic-snow-ke.webp"
+    },
+    {
+     "slug": "kem-nen-maybelline-min-nhe-kiem-dau-chong-nang-112",
+     "image": "/images/google-shopping-kem-nen-maybelli.webp"
+    },
+    {
+     "slug": "xit-khoa-makeup-silkygirl-giu-lop-trang-diem-lau-troi-70ml",
+     "image": "/images/untitled-design-2022-12-19t141.webp"
+    },
+    {
+     "slug": "sieu-phan-nuoc-gilaa-cang-bong-02-natural-beige-15g",
+     "image": "/images/han-nuoc-gilaa-vegan-super-glow.webp"
+    }
+   ]
+  },
+  {
+   "href": "/son-tint",
+   "image": "/images/danhmuc_2.webp",
+   "title": "Son tint",
+   "count": "4",
+   "products": [
+    {
+     "slug": "son-duong-lipice-red-huong-hoa-anh-dao-do-mong-2-4g-hello-kitty-sheer-color",
+     "image": "/images/son-duong-co-mau-lipice-do-mong.webp"
+    },
+    {
+     "slug": "son-thoi-3ce-min-li-222-step-and-go-do-dat-3-5g",
+     "image": "/images/google-shopping-230700026-167887.webp"
+    },
+    {
+     "slug": "son-thoi-li-3ce-vo-trong-suot-giving-pleasure-cam-do-3-5g",
+     "image": "/images/son-thoi-li-3ce-soft-matte-mau-g.webp"
+    },
+    {
+     "slug": "son-li-maybelline-min-moi-sieu-nhe-1299-do-cam-dat-1-7g",
+     "image": "/images/1686983663359-son-li-maybelline-1.webp"
+    }
+   ]
+  },
+  {
+   "href": "/cham-soc-co-the",
+   "image": "/images/danhmuc_3.webp",
+   "title": "Chăm sóc cơ thể",
+   "count": "49",
+   "products": [
+    {
+     "slug": "gel-rua-mat-svr-khong-chua-xa-phong-cho-da-dau-400ml-sebiaclear-gel-moussant",
+     "image": "/images/google-shopping-gel-rua-mat-svr.webp"
+    },
+    {
+     "slug": "gel-rua-mat-cosrx-tram-tra-0-5-bha-co-do-ph-thap-150ml-low-ph-good-morning-gel-cleanser",
+     "image": "/images/google-shopping-gel-rua-mat-cosr.webp"
+    },
+    {
+     "slug": "nuoc-tay-trang-l-oreal-tuoi-mat-cho-da-dau-hon-hop-400ml-micellar-water-3-in-1-refreshing-even-for-sensitive-skin",
+     "image": "/images/google-shopping-nuoc-tay-trang-t.webp"
+    },
+    {
+     "slug": "sua-tam-on-the-body-duong-am-huong-tinh-te-1000g-perfume-shower-body-wash-classic-pink",
+     "image": "/images/google-shopping-sua-tam-on-the-b.webp"
+    }
+   ]
+  },
+  {
+   "href": "/sua-rua-mat",
+   "image": "/images/danhmuc_4.webp",
+   "title": "Sữa rửa mặt",
+   "count": "11",
+   "products": [
+    {
+     "slug": "sua-rua-mat-cocoon-chiet-xuat-tu-nghe-hung-yen-310ml-hung-yen-turmeric-cleanser",
+     "image": "/images/google-shopping-sua-rua-mat-coco.webp"
+    },
+    {
+     "slug": "combo-2-sua-rua-mat-senka-tao-bot-chiet-xuat-to-tam-trang-120g",
+     "image": "/images/google-shopping-422213041-169474.webp"
+    },
+    {
+     "slug": "sua-rua-mat-senka-tao-bot-bo-sung-collagen-120g-perfect-whip-collagen-in",
+     "image": "/images/1622858205330-sua-rua-mat-tao-bo-removebg-preview-min.webp"
+    },
+    {
+     "slug": "gel-rua-mat-eucerin-cho-da-nhon-mun-200ml-pro-acne-solution-cleansing-gel",
+     "image": "/images/google-shopping-gel-rua-mat-euce.webp"
+    }
+   ]
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/danhmuc_5.webp",
+   "title": "Toner",
+   "count": "7",
+   "products": [
+    {
+     "slug": "toner-laneige-duong-am-danh-cho-da-kho-200ml-essential-power-skin-refiner-moisture",
+     "image": "/images/google-shopping-nuoc-can-bang-du.webp"
+    },
+    {
+     "slug": "toner-laneige-duong-am-cho-da-dau-va-hon-hop-160ml-water-bank-blue-ha-toner-oily",
+     "image": "/images/google-shopping-nuoc-can-bang-la-1.webp"
+    },
+    {
+     "slug": "toner-laneige-giup-cai-thien-nep-nhan-120ml-time-freeze-skin-refiner",
+     "image": "/images/google-shopping-nuoc-can-bang-la.webp"
+    },
+    {
+     "slug": "nuoc-can-bang-kiehl-s-hoa-cuc-lam-diu-da-500ml-calendula-herbal-extract-alcohol-free-toner",
+     "image": "/images/870-calen-toner-500ml-ab9b86d484-removebg-preview-min.webp"
+    }
+   ]
+  }
+ ],
+ "mostSearch": [
+  {
+   "title": "Kem Chống Nắng",
+   "href": "/kem-chong-nang"
+  },
+  {
+   "title": "Kem Dưỡng Ẩm",
+   "href": "/kem-duong-am"
+  },
+  {
+   "title": "Sữa Rửa Mặt",
+   "href": "/sua-rua-mat"
+  },
+  {
+   "title": "Bông Tẩy Trang",
+   "href": "/bong-tay-trang"
+  },
+  {
+   "title": "Sữa Rửa Mặt SVR",
+   "href": "/sua-rua-mat-svr"
+  },
+  {
+   "title": "Mặt Nạ",
+   "href": "/mat-na-1"
+  },
+  {
+   "title": "Hỗ Trợ Tiêu Hoá",
+   "href": "/ho-tro-tieu-hoa"
+  },
+  {
+   "title": "Dầu Gội",
+   "href": "/dau-goi"
+  },
+  {
+   "title": "Cosrx",
+   "href": "/cosrx-1"
+  },
+  {
+   "title": "Chống lão hóa",
+   "href": "/chong-lao-hoa"
+  },
+  {
+   "title": "Cushion",
+   "href": "/cushion"
+  },
+  {
+   "title": "Dưỡng thể",
+   "href": "/duong-the"
+  },
+  {
+   "title": "Mặt nạ dưỡng",
+   "href": "/mat-na-duong"
+  },
+  {
+   "title": "Phụ kiện làm sạch",
+   "href": "/phu-kien-lam-sach"
+  },
+  {
+   "title": "Kem dưỡng mắt",
+   "href": "/kem-duong-mat"
+  },
+  {
+   "title": "Xịt khoáng",
+   "href": "/xit-khoang"
+  },
+  {
+   "title": "Vaseline",
+   "href": "/vaseline"
+  },
+  {
+   "title": "Vetaphil",
+   "href": "/cetaphil"
+  },
+  {
+   "title": "Loreal",
+   "href": "/loreal"
+  }
+ ],
+ "sixBanners": [
+  {
+   "href": "/collections/all",
+   "image": "/images/img_5banner_1.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/img_5banner_2.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/img_5banner_3.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/img_5banner_4.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/img_5banner_5.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/img_5banner_6.webp"
+  }
+ ],
+ "threeBanners": [
+  {
+   "href": "/collections/all",
+   "image": "/images/img_3banner_1.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/img_3banner_2.webp"
+  },
+  {
+   "href": "/collections/all",
+   "image": "/images/img_3banner_3.webp"
+  }
+ ],
+ "tabs": {
+  "section_product_tab": {
+   "title": "DA ĐẸP - THÊM TỰ TIN CÙNG DINO BEAUTE",
+   "tabs": [
+    "Tẩy trang",
+    "Sữa rửa mặt",
+    "Toner"
+   ],
+   "banner": "/images/img_bantab1.webp"
+  },
+  "section_product_tab_2": {
+   "title": "TOP SẢN PHẨM DƯỠNG DA ẨM MỊN",
+   "tabs": [
+    "Chăm sóc toàn thân",
+    "Dưỡng thể",
+    "Sữa / Gel tắm"
+   ],
+   "banner": null
+  },
+  "section_product_tab_3": {
+   "title": "Xu hướng làm đẹp",
+   "tabs": [
+    "Trang điểm",
+    "Dưỡng da",
+    "Trắng da"
+   ],
+   "banner": null
+  }
+ },
+ "quote": {
+  "title": "DINO BEAUTÉ Không phải những người đẹp là những người hạnh phúc, mà những người hạnh phúc mới là những người đẹp.",
+  "text": "Không phải những người đẹp là những người hạnh phúc, mà những người hạnh phúc mới là những người đẹp.",
+  "background": "/images/bg_product_2.webp"
+ },
+ "videos": [
+  "/images/img_video_1.webp",
+  "/images/img_video_2.webp",
+  "/images/img_video_3.webp",
+  "/images/img_video_4.webp",
+  "/images/img_video_5.webp",
+  "/images/img_video_6.webp",
+  "/images/img_video_7.webp",
+  "/images/img_video_8.webp"
+ ],
+ "blogTabs": [
+  "Tin tức",
+  "Cách chăm sóc da",
+  "Góc review",
+  "Dưỡng chất cho làn da"
+ ]
+}
