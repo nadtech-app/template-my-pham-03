@@ -1,3 +1,4 @@
+import { StatCount } from "@/components/stat-count";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProductDetail from "@/components/ProductDetail";
@@ -143,7 +144,7 @@ export default async function SlugPage({ params }: Props) {
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
             {site.storeStats.map((x) => (
               <div key={x.label} className="flex items-center justify-between rounded-[10px] bg-[#f5f5f5] p-4">
-                <div><p className="text-2xl font-bold text-main">{x.value}</p><p>{x.label}</p></div>
+                <div><p className="text-2xl font-bold text-main"><StatCount value={x.value} /></p><p>{x.label}</p></div>
                 <img src={x.icon} alt="" className="h-12 w-12" />
               </div>
             ))}
